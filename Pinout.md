@@ -3,6 +3,9 @@ Click here to see the [schematics ](https://www.st.com/resource/en/schematic_pac
 
 |Pin | Function|
  --- | ------- 
+PB6  | VL53L1_SCL
+PB9  | VL53L1_SDA
+PB8  | VL53L1_IT
 PE11 | Weeel1_Enable
 PD12 | Weeel1_Forward 
 PD13 | Weeel1_Backward
