@@ -14,6 +14,8 @@ PE14 | Weeel2_Enable
 PD14 | Weeel2_Forward
 PD15 | Weeel2_Backward
 PF13 | Weeel2_I_Sense
+PF0  | MPU9250_I2C_SDA
+PF1  | MPU9250_I2C_SCL
 PF6  | BLE_RX
 PF7  | BLE_TX
 PA13 | BLE_IT
